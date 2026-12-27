@@ -2,7 +2,9 @@
 
 A Wi-Fi LED notice board. An authorised user types a notice on a web page, and the board picks it up and scrolls it across a P10 LED display.
 
-![Back of the P10 panels during assembly](images/panel-back.jpg)
+![P10 LED panel showing red text](images/panel-front.jpg)
+
+*One P10 panel in an early test with an Arduino Uno. The full board uses an ESP32 and three panels.*
 
 ## How it works
 
@@ -21,6 +23,8 @@ If Wi-Fi drops, the board retries every 10 seconds. If it cannot connect, it sho
 - 3 P10 LED panels, 32 x 16 each, in a row (96 x 16 pixels)
 - 5 V, 10 A power supply
 - 16-pin ribbon cables, general purpose PCB, aluminium frame
+
+![Back of the P10 panels during assembly](images/panel-back.jpg)
 
 ## Wiring
 
