@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">ESP32 to P10 LED panel wiring (DMD32 library pins)</text>
+
+  <rect x="90" y="65" width="190" height="300" rx="8" fill="#e8eef7" stroke="#1f3a68" stroke-width="2"/>
+  <text x="110" y="92" font-size="17" font-weight="bold" fill="#1f3a68">ESP32</text>
+  <rect x="600" y="65" width="210" height="300" rx="8" fill="#fdeeee" stroke="#8b1e1e" stroke-width="2"/>
+  <text x="790" y="92" text-anchor="end" font-size="17" font-weight="bold" fill="#8b1e1e">P10 input (16-pin)</text>
+
+  <g stroke-width="3" fill="none">
+    <line x1="280" y1="125" x2="600" y2="125" stroke="#7c3aed"/>
+    <line x1="280" y1="162" x2="600" y2="162" stroke="#dc2626"/>
+    <line x1="280" y1="199" x2="600" y2="199" stroke="#ca8a04"/>
+    <line x1="280" y1="236" x2="600" y2="236" stroke="#16a34a"/>
+    <line x1="280" y1="273" x2="600" y2="273" stroke="#0284c7"/>
+    <line x1="280" y1="310" x2="600" y2="310" stroke="#92400e"/>
+    <line x1="280" y1="347" x2="600" y2="347" stroke="#111827"/>
+  </g>
+
+  <g font-size="15" fill="#111827" text-anchor="end">
+    <text x="268" y="130">GPIO 22</text><text x="268" y="167">GPIO 19</text><text x="268" y="204">GPIO 21</text>
+    <text x="268" y="241">GPIO 18</text><text x="268" y="278">GPIO 2</text><text x="268" y="315">GPIO 23</text><text x="268" y="352">GND</text>
+  </g>
+  <g font-size="15" fill="#111827">
+    <text x="612" y="130">OE (pin 1)</text><text x="612" y="167">A (pin 2)</text><text x="612" y="204">B (pin 4)</text>
+    <text x="612" y="241">CLK (pin 8)</text><text x="612" y="278">LAT / SCLK (pin 10)</text><text x="612" y="315">Data R (pin 12)</text><text x="612" y="352">GND (pin 3)</text>
+  </g>
+  <g font-size="13" fill="#374151" text-anchor="middle">
+    <text x="440" y="118">display on/off</text><text x="440" y="155">row select</text><text x="440" y="192">row select</text>
+    <text x="440" y="229">SPI clock</text><text x="440" y="266">latch</text><text x="440" y="303">SPI data</text><text x="440" y="340">common ground</text>
+  </g>
+
+  <rect x="330" y="410" width="240" height="56" rx="8" fill="#fff7e6" stroke="#b45309" stroke-width="2"/>
+  <text x="450" y="444" text-anchor="middle" font-size="16" font-weight="bold" fill="#92400e">5 V, 10 A power supply</text>
+  <g stroke-width="3" fill="none">
+    <polyline points="330,425 150,425 150,365" stroke="#dc2626"/><polyline points="330,450 200,450 200,365" stroke="#111827"/>
+    <polyline points="570,425 750,425 750,365" stroke="#dc2626"/><polyline points="570,450 700,450 700,365" stroke="#111827"/>
+  </g>
+  <g font-size="13" fill="#111827">
+    <text x="143" y="395" text-anchor="end">5 V to VIN</text><text x="208" y="395">GND</text>
+    <text x="693" y="395" text-anchor="end">GND</text><text x="758" y="395">5 V</text>
+  </g>
+  <text x="450" y="490" text-anchor="middle" font-size="13" fill="#374151">Chain the panels: output of one panel to the input of the next. Power every panel from the 5 V supply.</text>
+</svg>
